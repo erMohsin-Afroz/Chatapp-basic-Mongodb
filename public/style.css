@@ -1,0 +1,48 @@
+body{
+    margin: 20px;
+    color: bla;
+    background-color: rgb(202, 255, 203);
+    
+}
+.chat{
+    background-color: rgb(71, 174, 71);
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    font-style: oblique ;
+
+}
+
+.msg{
+    background-color: rgb(168, 250, 187);
+    color: black;
+    border-radius: 20px;
+    padding: 1px 10px;
+}
+h2{
+    text-align: center;
+}
+input{
+    width: 25%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccd1d9;
+    border-radius: 8px;
+    
+}
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccd1d9;
+    border-radius: 8px;
+    box-sizing: border-box;}
+
+ button {
+    width: 100%;
+    padding: 12px;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 25px;
+    background-color: rgb(147, 248, 197);
+}
